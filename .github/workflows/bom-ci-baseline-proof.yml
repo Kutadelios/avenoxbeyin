@@ -1,0 +1,45 @@
+name: Reproduce the existing migration lock test on main
+
+on:
+  push:
+    branches: [codex/bom-ci-baseline-proof-20261211]
+
+permissions:
+  contents: read
+
+jobs:
+  migration-lock-main:
+    runs-on: macos-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: avenoxai/avenoxbeyin
+          ref: c87a8a6ed6aa02d871857587475fea9b90fc8065
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Repeat the stock lock regression at the exact main revision
+        run: |
+          git rev-parse HEAD
+          python - <<'PY'
+          from concurrent.futures import ThreadPoolExecutor
+          import subprocess
+          import sys
+
+          test = 'tests.v3_migration_test.MigrationTest.test_stock_v2_flush_holds_its_lock_for_as_long_as_it_says_inflight'
+
+          def run(number):
+              process = subprocess.run([sys.executable, '-m', 'unittest', test],
+                                       text=True, capture_output=True, timeout=60)
+              return number, process
+
+          count = 0
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              for number, process in pool.map(run, range(1, 201)):
+                  if process.returncode:
+                      count += 1
+                      print(f'Run {number} failed:\n{process.stdout}{process.stderr}', flush=True)
+          print(f'{count}/200 runs failed on upstream/main@c87a8a6e', flush=True)
+          sys.exit(bool(count))
+          PY
