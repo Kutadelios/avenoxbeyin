@@ -1,0 +1,470 @@
+[
+  {
+    "name": "Martı İskelesi",
+    "question": "Martı İskelesi festivalinde güncel günlük katılımcı üst sınırı kaçtır, gece mekik servisleri son düzenlemeyle nereden kalkacak ve gönüllü saha eğitimi hangi tarihte yapılacak?",
+    "singles": [
+      "Martı İskelesi festivalinde güncel günlük katılımcı üst sınırı kaç kişidir?",
+      "Martı İskelesi festivalinde gece mekik servisleri son düzenlemeyle nereden kalkacak?",
+      "Martı İskelesi festivalinde gönüllü saha eğitimi hangi tarihte yapılacak?"
+    ],
+    "sections": [
+      {
+        "day": "2026-05-22",
+        "heading": "Gece Mekik Servisi Güzergahı",
+        "fact": "Son düzenlemeyle gece mekik servislerinin kalkış noktası Doğu Mendireği oldu.",
+        "filler": "Akşam konserlerinden sonra kalabalığın yollarda sıkışmaması için ulaşım ekibi geniş kapsamlı bir trafik akış planı hazırladı. Yaya yollarındaki yönlendirme tabelalarının karanlıkta rahat okunabilmesi amacıyla düşük enerjili güneş lambaları yerleştirilecek. Araç sürücülerinin yoğun saatlerde telsiz üzerinden anlık koordinasyon sağlaması ve bekleme alanlarını düzenli biçimde boşaltması bekleniyor. Böylece sahil çevresindeki gürültü düzeyi de kontrol altında tutulacak."
+      },
+      {
+        "day": "2026-05-04",
+        "heading": "İlk Katılımcı Kapasitesi Notu",
+        "fact": "Günlük katılımcı üst sınırı ilk planda 1800 kişi olarak belirlendi.",
+        "filler": "Kumsal alanının doğal dokusunu korumak için giriş bölgelerinde ahşap yürüyüş platformları kurulması planlanıyor. Ziyaretçilerin gölge alanlara dengeli dağılması amacıyla dinlenme noktaları sahil şeridine eşit aralıklarla yerleştirilecek. Ayrıca giriş görevlileri bilet kontrollerini hızlandırmak için şerit bariyerleri sabahın erken saatlerinde hazır duruma getirecek. Tüm bu hazırlıklar kalabalık yönetimini ilk günden itibaren sorunsuz hale getirmeyi amaçlıyor."
+      },
+      {
+        "day": "2026-05-14",
+        "heading": "Gönüllü Saha Eğitimi Takvimi",
+        "fact": "Gönüllü saha eğitimi 12 Haziran 2026 tarihinde eksiksiz yapılacaktır.",
+        "filler": "Etkinlik boyunca bilgilendirme masalarında görev alacak ekiplerin temel yönlendirme kurallarını önceden tanıması büyük önem taşıyor. Acil çıkış koridorlarının açık tutulması ve kayıp eşya biriminin işleyişi uygulamalı senaryolarla anlatılacak. Katılan kişilere şapka, su matarası ve yaka kartı dağıtımı aynı gün içinde tamamlanacak. Saha sorumluları tüm grupların iletişim kanallarını test ederek çalışma düzenini netleştirecek."
+      },
+      {
+        "day": "2026-05-11",
+        "heading": "Gölgelik ve Tente Bakımı",
+        "fact": "Kumsal boyunca ahşap gölgeliklerin bakımı rüzgar testinden önce tamamlanacak.",
+        "filler": "Öğle saatlerindeki yüksek güneş ışınlarına karşı dinlenme köşelerinde kalın dokulu keten kumaşlar tercih edildi. Bağlantı halatlarının tuzlu deniz havasından etkilenmemesi için paslanmaz çelik halkalar kullanılacak. Kurulum ekibi her akşam rüzgar hızını ölçerek gerdirme iplerini yeniden kontrol edecek. Yedek direkler ve sabitleme kazıkları ise malzeme deposunun kuru bölümünde düzenli biçimde istiflenerek bekletilecek."
+      },
+      {
+        "day": "2026-05-19",
+        "heading": "Güncel Katılımcı Kapasitesi Kararı",
+        "fact": "Güncellenen kararla günlük katılımcı üst sınırı 2400 kişiye çıkarıldı.",
+        "filler": "Ek su dağıtım noktaları ve genişletilmiş tuvalet kabinleri sahanın doğu ucundaki boş alana konumlandırıldı. Sağlık görevlileri iki ayrı noktada sabit ilk yardım çadırı kurarak olası güneş çarpmalarına karşı hazırlık yapacak. Gıda tezgahlarının önündeki bekleme sıralarının ana yürüyüş yolunu kapatmaması için ek şeritler çekilecek. Böylelikle artan yoğunluğa rağmen dolaşım alanları her saat ferah kalacak."
+      },
+      {
+        "day": "2026-05-07",
+        "heading": "İlk Mekik Servisi Planı",
+        "fact": "Gece mekik servislerinin ilk kalkış noktası Batı Rıhtımı olarak seçildi.",
+        "filler": "Akşam saatlerinde araçların manevra yapabilmesi için sahil yolu kenarındaki aydınlatma direklerinin güçlendirilmesi görüşüldü. Yolcu iniş binişlerinin düzenli ilerlemesi amacıyla durak zeminine kaymaz kauçuk şeritler serilmesi kararlaştırıldı. Ayrıca güvenlik görevlilerinin gece boyunca durak çevresinde devriye gezmesi ve yaşlı ziyaretçilere öncelik tanıması öngörülüyor. Ulaşım ekibi bu düzenlemenin sahil çıkışındaki yaya trafiğini rahatlatacağını değerlendiriyor."
+      }
+    ],
+    "gold": [
+      4,
+      0,
+      2
+    ]
+  },
+  {
+    "name": "Fener Kumsalı",
+    "question": "Fener Kumsalı festivalinde ana sahne müzik yayını son izinle saat kaçta bitecek, güncel yerleşimde yiyecek alanında kaç tezgah bulunacak ve genel ses ve ışık provası hangi tarihte yapılacak?",
+    "singles": [
+      "Fener Kumsalı festivalinde ana sahne müzik yayını son izne göre saat kaçta bitecek?",
+      "Fener Kumsalı festivalinde güncel yerleşime göre yiyecek alanında toplam kaç tezgah bulunacak?",
+      "Fener Kumsalı festivalinde genel ses ve ışık provası hangi tarihte yapılacak?"
+    ],
+    "sections": [
+      {
+        "day": "2026-06-02",
+        "heading": "İlk Sahne Yayın Saati",
+        "fact": "Ana sahne müzik yayın bitiş saati başlangıçta 23.00 olarak planlandı.",
+        "filler": "Kıyıdaki yerleşim alanlarına ses taşınmasını azaltmak için hoparlör kuleleri denize doğru hafif eğimli açıyla yerleştirildi. Akustik uzmanları rüzgar yönüne göre bas frekanslarının dağılımını ölçerek dengeleme ayarları üzerinde çalıştı. Sahne arkasındaki jeneratörlerin sessiz kabin içinde çalıştırılması ve kabloların kum altında güvenli kanallardan geçirilmesi kararlaştırıldı. Gece aydınlatma lambaları ise yalnızca sahne çevresini aydınlatacak biçimde sınırlandırıldı."
+      },
+      {
+        "day": "2026-06-10",
+        "heading": "Ses ve Işık Provası",
+        "fact": "Genel ses ve ışık provası 4 Temmuz 2026 gününde yapılacak.",
+        "filler": "Teknik ekipler sahne üstü askı sistemlerinin yük dayanımını ölçerek tüm bağlantı noktalarını tek tek kontrol edecek. Işık masası ile sahne önü spotları arasındaki kablo hatları yedekli biçimde döşenecek. Denizden esen nemli havanın elektrik panolarına zarar vermemesi için koruyucu yalıtım örtüleri hazır tutulacak. Ayrıca acil durum anons sisteminin sahilin en uzak köşesinden bile net duyulması sağlanacak."
+      },
+      {
+        "day": "2026-06-18",
+        "heading": "Güncel Yiyecek Alanı Düzeni",
+        "fact": "Güncel yerleşimde yiyecek alanı toplam tezgah sayısı 22 adede yükseldi.",
+        "filler": "Sıcak havalarda ürünlerin tazeliğini korumak amacıyla soğuk zincir dolapları gölgelikli arka koridora yerleştirildi. Katılımcıların oturup yemek yiyebilmesi için ahşap piknik masaları deniz esintisini alan açık terasa dizildi. Atık yağların ve yemek artıklarının düzenli toplanması için her sıranın sonunda kapalı geri dönüşüm kutuları bulunacak. Hijyen ekibi gün içinde belirli aralıklarla tezgah temizliğini yerinde denetleyecek."
+      },
+      {
+        "day": "2026-06-08",
+        "heading": "Deniz Sınırı Şamandıra Hattı",
+        "fact": "Yüzme sınırını gösteren turuncu şamandıra hattı kıyıdan elli metre açığa çekilecek.",
+        "filler": "Gündüz etkinlikleri sırasında denize girmek isteyen ziyaretçilerin güvenliği için iki cankurtaran kulesi kumsalın iki ucuna yerleştirildi. Küçük kürekli teknelerin yüzme bölgesine yaklaşmasını engellemek amacıyla uyarı bayrakları yüksek direklere asılacak. Cankurtaran görevlileri dürbün ve düdük donanımlarıyla sürekli nöbet tutacak. Akşam karanlığı çöktüğünde ise kıyı şeridindeki güvenlik şeritleri kapatılarak suya giriş tamamen durdurulacak."
+      },
+      {
+        "day": "2026-06-05",
+        "heading": "İlk Yiyecek Tezgahı Taslağı",
+        "fact": "Yiyecek alanı toplam tezgah sayısı ilk taslakta 16 olarak yazıldı.",
+        "filler": "Standların elektrik ve temiz su hatlarına kolayca bağlanabilmesi için mutfak koridoru taş döşemeli alanın hemen yanına çizildi. Sıcak içecek ve soğuk tatlı sunumu yapan bölümlerin ayrı uçlarda yer alması kalabalık sıkışıklığını azaltmayı hedefliyor. Koku oluşumunu engellemek adına baca filtreleri ve taşınabilir davlumbaz üniteleri kurulum öncesi tek tek incelenecek. Servis bankolarının yüksekliği erişilebilirlik kurallarına uygun tutuldu."
+      },
+      {
+        "day": "2026-06-16",
+        "heading": "Güncel Sahne Kapanış İzni",
+        "fact": "Yeni izinle ana sahne müzik yayın bitiş saati 00.30 oldu.",
+        "filler": "Gece programının son bölümünde akustik enstrümanların ön planda olacağı sakin bir dinleti akışı düzenlendi. Sahne ışıkları son performansın ardından kademeli olarak kısılarak çıkış yolları belirginleştirilecek. Çevre sakinlerinin rahatsız olmaması için düşük frekanslı hoparlörler son saat diliminde devre dışı bırakılacak. Teknik ekip konser sonrası sahne kablolarını toplayarak ekipmanları nemden koruyan kapalı kasalara yerleştirecek."
+      }
+    ],
+    "gold": [
+      5,
+      2,
+      1
+    ]
+  },
+  {
+    "name": "Yosun Koyu",
+    "question": "Yosun Koyu festivalinde son karara göre çadır kamp alanı kapasitesi kaçtır, akustik yan sahne güncel planda nerede kurulacak ve sahil temizliği ile alan teslimi hangi tarihte bitecek?",
+    "singles": [
+      "Yosun Koyu festivalinde son karara göre çadır kamp alanı kapasitesi kaç çadırdır?",
+      "Yosun Koyu festivalinde güncel planda akustik yan sahnenin konumu neresi oldu?",
+      "Yosun Koyu festivalinde sahil temizliği ve alan teslimi hangi tarihte bitecek?"
+    ],
+    "sections": [
+      {
+        "day": "2026-07-09",
+        "heading": "Kayıp Eşya Birimi Düzeni",
+        "fact": "Kayıp eşya çadırı ana danışma noktasının hemen yanında hizmet verecek.",
+        "filler": "Kalabalık etkinliklerde sıkça düşürülen telefon, cüzdan ve güneş gözlüğü gibi eşyalar numaralı poşetlerde saklanacak. Teslim alınan her parça deftere ayrıntılı tarifiyle kaydedilerek kilitli dolaplara konulacak. Sahil çıkışına yakın konumlanan bu birim sayesinde ziyaretçiler ayrılmadan önce eksik eşyalarını kolayca sorabilecek. Festival sonrasında sahipsiz kalan parçalar ise bir hafta boyunca merkez depoda bekletilecek."
+      },
+      {
+        "day": "2026-07-06",
+        "heading": "İlk Yan Sahne Yerleşimi",
+        "fact": "Akustik yan sahnenin konumu ilk planda Güney Kayalıkları olarak seçildi.",
+        "filler": "Gün batımı saatlerinde küçük grupların dinleyebileceği samimi bir performans köşesi oluşturulması hedeflendi. Oturma minderlerinin taşlık zeminde zarar görmemesi için altlarına kalın hasır örtüler serilmesi düşünüldü. Rüzgar sesiyle müziğin karışmaması adına sahne arkasında doğal taş duvarlardan yararlanılması öngörüldü. Aydınlatma için ise yüksek direkler yerine yere yakın sıcak tonlu fenerlerin kullanılması planlandı."
+      },
+      {
+        "day": "2026-07-17",
+        "heading": "Güncel Kamp Alanı Kapasitesi",
+        "fact": "Son kararla çadır kamp alanı kapasitesi 125 çadıra çıkarıldı.",
+        "filler": "Konaklama bölgesindeki yeni parseller ağaç gölgelerinden en iyi biçimde yararlanacak şekilde numaralandırıldı. Kampçıların eşyalarını rahat taşıyabilmesi için giriş kapısında el arabaları hazır bulundurulacak. Sabah saatlerinde sıcak su ve duş alanlarında sıra oluşmaması adına ek kabinler kuruldu. Ayrıca kamp çevresindeki yürüme patikaları geceleri alçak güneş lambalarıyla kesintisiz biçimde aydınlatılacak."
+      },
+      {
+        "day": "2026-07-12",
+        "heading": "Sahil Temizliği Teslim Tarihi",
+        "fact": "Sahil temizliği ve alan teslimi 18 Ağustos 2026 tarihinde bitecek.",
+        "filler": "Etkinlik sona erdikten sonra tüm geçici yapılar doğal dokuya zarar vermeden sırayla sökülecek. Kum üzerinde kalan küçük cam ve metal parçalarını toplamak için ince elekli tırmıklar kullanılacak. Geri dönüştürülebilen ahşap paletler ve bez afişler ayrı kamyonlara yüklenerek depolara gönderilecek. Son denetimde kıyı şeridinin eski doğal haline kavuştuğu gözlemlenerek tutanak düzenlenecek."
+      },
+      {
+        "day": "2026-07-20",
+        "heading": "Güncel Yan Sahne Konumu",
+        "fact": "Güncel planda akustik yan sahnenin konumu Kuzey Çamlığı olarak değiştirildi.",
+        "filler": "Ağaçların doğal gölgesi öğleden sonra yapılan dinletilerde izleyicilere çok daha serin bir ortam sunuyor. Zemin eğimi sahne görüş açısını iyileştirdiği için arka sıralarda oturanlar bile performansları rahatça izleyebilecek. Yangın güvenliği kuralları gereği orman sınırına yakın bölümde açık alevli aydınlatma araçlarına izin verilmeyecek. Ses düzeyi ise ana sahneyle çakışmayacak biçimde düşük seviyede tutulacak."
+      },
+      {
+        "day": "2026-07-03",
+        "heading": "İlk Kamp Alanı Planı",
+        "fact": "Çadır kamp alanı kapasitesi ilk hazırlıkta 90 çadır olarak ayrıldı.",
+        "filler": "Zemindeki çakıl taşlarının temizlenmesi ve uyku alanlarının düzleştirilmesi için saha ekibi erken çalışma başlattı. Kamp sakinlerinin ortak kullanımına sunulacak içme suyu çeşmeleri merkezi yürüyüş yolunun kenarına bağlandı. Gece serinliğine karşı ortak alanda ateş yakılması yerine kalın yün battaniye kiralama noktası kurulması kararlaştırıldı. Kayıt masası ise kamp girişindeki ahşap kulübede gün boyu açık kalacak."
+      }
+    ],
+    "gold": [
+      2,
+      4,
+      3
+    ]
+  },
+  {
+    "name": "Kış Yaprağı",
+    "question": "Kış Yaprağı sergisi kapsamında gece turunun hangi gün yapılacağını, biletlerin nereden alınacağını ve serginin ne zaman açılacağını söyler misiniz?",
+    "singles": [
+      "Kış Yaprağı sergisinde gece turu hangi gün yapılmaktadır?",
+      "Kış Yaprağı sergisi için biletler nereden alınmaktadır?",
+      "Kış Yaprağı sergisi hangi tarihte açılacaktır?"
+    ],
+    "sections": [
+      {
+        "day": "2026-09-04",
+        "heading": "Akşam Gezisi Takvimi",
+        "fact": "Kış Yaprağı projesinde ilk taslağa göre gece turu cumartesi günü planlanıyordu.",
+        "filler": "Botanik bahçesinin serin akşam atmosferinde yürüyüş rotalarının güvenli ve keyifli kalması için düşük yoğunluklu zemin aydınlatmaları tercih edildi. Yaprak dokularını gölgede bırakmayan sıcak tonlu ışıklar patika kenarlarına gizlendi. Ziyaretçilerin sessizliği koruyarak soğuğa dayanıklı bitkileri yakından inceleyebilmesi adına küçük gruplar halinde rehberli geçiş noktaları oluşturuldu ve yönlendirme tabelaları yenilendi. Bitkilerin gece dinlenme döngüsünü bozmamak için yüksek sesli anons yapılmayacaktır."
+      },
+      {
+        "day": "2026-09-12",
+        "heading": "Bilet Dağıtım Noktası",
+        "fact": "Başlangıçta Kış Yaprağı sergisi biletlerinin yalnızca cam köşk gişesinden satılması kararlaştırıldı.",
+        "filler": "Ziyaretçi yoğunluğunu dengede tutmak amacıyla basılı giriş kartlarının geri dönüştürülmüş pamuklu kâğıttan hazırlanması benimsendi. Her kartın üzerine sergide yer alan nadir yaprak türlerinden birinin sade çizimi yerleştirildi. Bahçe girişindeki bekleme alanına gölgelik tenteler kurularak yağışlı havalarda sıranın düzenli ilerlemesi hedeflendi. Görevliler ziyaretçilere kısa bilgilendirme broşürlerini de bu alanda dağıtacak. Ayrıca engelli erişimi için düz zeminli geçiş rampaları giriş holüne eklendi."
+      },
+      {
+        "day": "2026-09-25",
+        "heading": "Resmî Açılış Günü",
+        "fact": "Kış Yaprağı sergisi ziyaretçilere 14 Kasım 2026 tarihinde kapılarını resmen açacaktır.",
+        "filler": "Mevsim geçişinde yaprak renklerinin en belirgin göründüğü dönemi yakalamak için tüm dikim ve budama çalışmaları erkenden tamamlandı. Dış mekândaki herdemyeşil çalılar ile iç mekândaki eğreltiler arasındaki nem dengesi özel sensörler yerine düzenli el ölçümleriyle takip ediliyor. Sergi boyunca toprak örtüsünün korunması amacıyla yürüyüş yolları ahşap korkuluklarla bitki yataklarından ayrıldı. Böylece hassas kök bölgelerinin ziyaretçi adımlarından etkilenmesi tamamen önlenmiş oldu."
+      },
+      {
+        "day": "2026-10-03",
+        "heading": "Kışlık Bitki Bakımı",
+        "fact": "Soğuk havaya duyarlı tropikal türler gece boyunca cam serada korunacaktır.",
+        "filler": "Açık alandaki dayanıklı türlerin kökleri ise kuru çam iğneleri ve ince ağaç kabuğu karışımıyla örtüldü. Bahçe ekibi sabahın erken saatlerinde yaprak yüzeylerindeki çiy birikimini kontrol ederek mantar oluşumuna karşı önlem alıyor. Su depolarındaki sıcaklık dengelenerek sulama suyunun bitkilere doğrudan soğuk verilmesi engelleniyor ve haftalık gübreleme programı hava koşullarına göre esnetiliyor. Kuruyan dallar sessizce budanarak yeni sürgünlere yer açılıyor."
+      },
+      {
+        "day": "2026-10-18",
+        "heading": "Güncel Akşam Programı",
+        "fact": "Son değişiklikle Kış Yaprağı sergisinin gece turu artık çarşamba akşamları yapılıyor.",
+        "filler": "Hafta sonu bahçede oluşan genel kalabalığın akşam gezisinin sakinliğini bozmaması için programda yeniden düzenlemeye gidildi. Yeni akışta ziyaretçilerin fener ışığı altında yaprak damarlarını daha rahat gözlemleyebilmesi hedefleniyor. Sıcak bitki çayı ikramı ise turun tamamlanmasının ardından taş sundurma altında küçük porselen fincanlarla sessizce sunulacak ve fotoğraf çekiminde flaş kullanılmayacak. Böylece gece böceklerinin doğal yaşam alanı korunmuş oluyor."
+      },
+      {
+        "day": "2026-10-29",
+        "heading": "Yeni Bilet Masası",
+        "fact": "Alınan yeni kararla Kış Yaprağı biletleri artık kuzey avlu danışmasından alınmaktadır.",
+        "filler": "İç sera çevresindeki dar patikanın sergi açılışı öncesinde daraltılmaması ve bitkilerin zarar görmemesi için ziyaretçi kabul alanı genişletildi. Taş döşeli yeni karşılama bölümünde ziyaretçiler çantalarını emanet dolaplarına bırakabiliyor. Yön okları bahçe duvarlarına yerleştirilerek ilk kez gelen konukların yürüyüş güzergâhını kolayca takip etmesi sağlandı ve bekleme süresi kısaldı. Ayrıca alana yağmur sularını toplayan küçük bir süs havuzu eklendi."
+      }
+    ],
+    "gold": [
+      4,
+      5,
+      2
+    ]
+  },
+  {
+    "name": "Cam Orman",
+    "question": "Cam Orman sergisinin hangi alanda kurulacağını, ziyaretçilere hangi bitki fidesinin hediye edileceğini ve tohum takas etkinliğinin ne zaman yapılacağını öğrenebilir miyim?",
+    "singles": [
+      "Cam Orman sergisi hangi alanda kurulacaktır?",
+      "Cam Orman sergisinde ziyaretçilere hangi bitki fidesi hediye edilecektir?",
+      "Cam Orman kapsamındaki tohum takas etkinliği hangi tarihte yapılacaktır?"
+    ],
+    "sections": [
+      {
+        "day": "2026-03-08",
+        "heading": "Fide Hediyesi Planı",
+        "fact": "İlk bütçede Cam Orman ziyaretçilerine küçük biberiye fidesi hediye edilmesi öngörülmüştü.",
+        "filler": "Saksıların tek kullanımlık plastik yerine sıkıştırılmış hindistan cevizi lifinden üretilmesi kararlaştırıldı. Böylece ziyaretçiler eve döndüklerinde bitkiyi doğrudan toprağa aktarabilecek ve kökler zarar görmeyecek. Küçük ahşap çubuklar üzerine sulama sıklığı ile ışık ihtiyacını özetleyen kısa bakım notları yazıldı. Tüm fideler sergi boyunca özel raflarda nemlendirilerek taze tutulacak ve güneş ışığını dengeli alacak."
+      },
+      {
+        "day": "2026-03-19",
+        "heading": "Tohum Takas Günü",
+        "fact": "Cam Orman tohum takas etkinliği 22 Mayıs 2026 tarihinde bahçede düzenlenecektir.",
+        "filler": "Yerel bahçıvanların kendi yetiştirdikleri atalık sebze ve kır çiçeği tohumlarını getirebilmesi için avluya uzun ahşap masalar kurulacak. Tohum zarflarının nemden etkilenmemesi adına kurutulmuş lavanta keseleriyle birlikte saklanması öneriliyor. Katılımcılar getirdikleri her zarfın üzerine hasat yılını ve bitkinin büyüme yüksekliğini kurşun kalemle not düşerek diğer ziyaretçilerle deneyimlerini paylaşabilecek. Etkinlik alanında ücretsiz zarf da dağıtılacaktır."
+      },
+      {
+        "day": "2026-03-27",
+        "heading": "Sergi Alanı Taslağı",
+        "fact": "Başlangıç yerleşiminde Cam Orman sergisinin batı pavyonunda kurulması kararlaştırılmıştı.",
+        "filler": "Yüksek tavanlı eğrelti ağaçları ile tırmanıcı sarmaşıkların dikey düzende sergilenebilmesi için paslanmaz çelikten ince destek halatları hazırlandı. Zemin kaplamasında ayak sesini emen doğal mantar panellerin kullanılması uygun görüldü. Havalandırma pencerelerinin gün ortasında otomatik açılmaması, görevli personelin nem ölçümüne göre manuel olarak ayarlanması teknik ekip tarafından önerildi ve onaylandı. Ahşap korkulukların koruyucu yağı kokusuz seçildi."
+      },
+      {
+        "day": "2026-04-06",
+        "heading": "Güncel Yerleşim Kararı",
+        "fact": "Yapılan değişiklikle Cam Orman sergisi artık kubbeli kışlık serada kurulacaktır.",
+        "filler": "Mevsimsel rüzgârların daha yoğun hissedildiği cephelerde ince yapraklı tropikal örneklerin zarar görme riski ortaya çıktığı için yer değişimine gidildi. Yeni mekânın doğal gün ışığını dört yönden süzerek içeri alması bitkilerin fotosentez dengesini olumlu etkiliyor. Ayrıca geniş yürüyüş halkası sayesinde kalabalık ziyaretçi grupları birbirini engellemeden tüm koleksiyonu gezebilecek. Cam panellerin temizliği açılıştan önce tamamlanacak."
+      },
+      {
+        "day": "2026-04-15",
+        "heading": "Yeni Fide Seçimi",
+        "fact": "Güncel listeye göre Cam Orman ziyaretçilerine kekik fidesi hediye edilecektir.",
+        "filler": "Ev ortamında balkon veya pencere önünde kolayca büyüyebilen dayanıklı aromatik türlere öncelik verilmesi istenince üretim planı yenilendi. Seçilen genç bitkiler az suyla hayatta kalabildiği için ilk kez bitki yetiştirecek ziyaretçilere büyük kolaylık sağlıyor. Dağıtım masasının yanına saksı değişimi ve budama tekniklerini gösteren renkli çizim panoları yerleştirilerek bilgilendirme yapılacak. Yedek fideler arka bahçedeki gölgelikte bekletilecek."
+      },
+      {
+        "day": "2026-04-24",
+        "heading": "Sulama ve Nem",
+        "fact": "Eğrelti koleksiyonu için sabah saatlerinde ince sisleme yöntemi uygulanacaktır.",
+        "filler": "Sert musluk suyundaki kireç oranının yapraklarda beyaz lekeler bırakmaması için yağmur suyu sarnıçları yeniden elden geçirildi. Süzme sisteminden geçirilen yumuşak su, taş duvarlara monte edilen bakır borularla bitki adalarına taşınıyor. Öğleden sonra nem oranının aşırı yükselmesini önlemek amacıyla yalnızca kök bölgesine damlama yapılıyor ve zemin ızgaraları kuru tutuluyor. Bakım ekibi su basıncını her gün kontrol edecek."
+      }
+    ],
+    "gold": [
+      3,
+      4,
+      1
+    ]
+  },
+  {
+    "name": "Kızıl Eğrelti",
+    "question": "Kızıl Eğrelti sergisinde sesli rehberin hangi dillerde sunulacağını, fotoğraf atölyesinin kaç kişilik olacağını ve serginin ne zaman kapanacağını öğrenebilir miyim?",
+    "singles": [
+      "Kızıl Eğrelti sergisinde sesli rehber hangi dillerde sunulmaktadır?",
+      "Kızıl Eğrelti sergisi fotoğraf atölyesinin kontenjanı kaç kişidir?",
+      "Kızıl Eğrelti sergisi hangi tarihte kapanacaktır?"
+    ],
+    "sections": [
+      {
+        "day": "2026-05-02",
+        "heading": "Sesli Rehber Taslağı",
+        "fact": "İlk hazırlık aşamasında Kızıl Eğrelti sesli rehberi yalnızca Türkçe olarak kaydedildi.",
+        "filler": "Ziyaretçilerin bitki adlarını dinlerken ekranlara bakmak zorunda kalmaması için sade sesli anlatım metinleri hazırlandı. Her durakta bir eğrelti türünün doğal yaşam ortamı, yaprak biçimi ve spor çoğalma döngüsü kısa cümlelerle anlatılıyor. Kulaklıkların her kullanım sonrasında doğal içerikli solüsyonla temizlenmesi ve şarj istasyonunda düzenli olarak sıralanması kararlaştırıldı. Kayıtlar gürültüsüz odada yüksek netlikle tamamlandı."
+      },
+      {
+        "day": "2026-05-11",
+        "heading": "Atölye Katılım Sınırı",
+        "fact": "Başlangıçta Kızıl Eğrelti fotoğraf atölyesinin kontenjanı 12 kişi ile sınırlandırılmıştı.",
+        "filler": "Dar yürüme yollarında tripodların birbirine çarpmasını önlemek ve bitkilerin hassas yapraklarına zarar vermemek amacıyla küçük grup çalışması benimsendi. Katılımcıların makro çekim sırasında ışığı yumuşatmak için küçük yansıtıcı kartlar kullanması teşvik ediliyor. Atölye boyunca doğal gün ışığının açısına göre bahçenin farklı köşelerinde kısa uygulamalı duraklar planlandı ve rehber notları hazırlandı. Çekim öncesinde kurallar kısaca hatırlatılacak."
+      },
+      {
+        "day": "2026-05-20",
+        "heading": "Sergi Kapanış Tarihi",
+        "fact": "Yaz dönemindeki Kızıl Eğrelti sergisi 30 Ağustos 2026 tarihinde sona erecektir.",
+        "filler": "Sıcak yaz aylarının ardından bitkilerin dinlenme ve kök güçlendirme sürecine rahatça geçebilmesi için sergi takvimi mevsim koşullarına göre belirlendi. Son haftada biriken ziyaretçi notları ve çizim defterleri bahçe arşivinde saklanmak üzere toplanacak. Geçici sergileme masaları sökülerek bitkilerin kalıcı bakım bölümlerine taşınması ekibin sonbahar hazırlıkları kapsamında planlandı. Toprak yatakları yeniden havalandırılıp düzenlenecek."
+      },
+      {
+        "day": "2026-06-04",
+        "heading": "Güncel Atölye Kontenjanı",
+        "fact": "Gelen yoğun talep üzerine Kızıl Eğrelti fotoğraf atölyesi kontenjanı 18 kişiye çıkarıldı.",
+        "filler": "Açık alandaki geniş taş teras da çekim rotasına eklendiği için katılımcıların sıkışmadan rahatça çalışabileceği yeni duraklar oluşturuldu. Her katılımcının ışığı doğru açıdan yakalayabilmesi amacıyla grup iki ayrı çekim istasyonunda dönüşümlü olarak ilerleyecek. Su püskürtme şişeleriyle yaprak üzerindeki damlacıkların doğal biçimde fotoğraflanması uygulamalı bölümde gösterilecek. Çekim sonrasında kısa değerlendirme sohbeti yapılacaktır."
+      },
+      {
+        "day": "2026-06-14",
+        "heading": "Botanik Çizim Köşesi",
+        "fact": "Gölge çardağının altında ziyaretçiler için ücretsiz karakalem çizim masaları kurulacaktır.",
+        "filler": "Yaprak kenarlarındaki dişli yapıyı ve ince damar ağlarını gözlemlemek isteyen ziyaretçilere büyüteçler de ödünç veriliyor. Masalara yerleştirilen kalın dokulu kâğıtlar ile yumuşak uçlu kalemler gün boyunca görevliler tarafından yenileniyor. Tamamlanan eskizlerden seçilen örnekler ziyaretçilerin izniyle sergileme panosuna asılarak bahçedeki ortak görsel günlüğün bir parçası haline getiriliyor. Çocuklar için renkli kuru boyalar da bulundurulacak."
+      },
+      {
+        "day": "2026-06-22",
+        "heading": "Genişletilen Sesli Rehber",
+        "fact": "Yapılan eklemeyle Kızıl Eğrelti sesli rehberi artık Türkçe ve İngilizce sunuluyor.",
+        "filler": "Yurt dışından gelen konukların da bitki etiketlerindeki botanik bilgileri eksiksiz anlayabilmesi amacıyla yeni çeviri kayıtları tamamlandı. Cihaz üzerindeki tek tuşla dil seçimi yapılabiliyor ve ses seviyesi dış ortam gürültüsüne göre kolayca ayarlanabiliyor. Ayrıca her bitki durağına yerleştirilen numaralı taş plakalar sayesinde dinleyiciler aradıkları kayda vakit kaybetmeden ulaşabiliyor. Kulaklık süngerleri her gün yenileriyle değiştirilecek."
+      }
+    ],
+    "gold": [
+      5,
+      3,
+      2
+    ]
+  },
+  {
+    "name": "Kızıl Fırın",
+    "question": "Kızıl Fırın seramik atölyesi için son karar verilen elektrikli fırın kapasitesi kaç litredir, kurs kontenjanı kaç kişidir ve resmi açılış hangi tarihte yapılacaktır?",
+    "singles": [
+      "Kızıl Fırın seramik atölyesi için son karar verilen elektrikli fırın kapasitesi kaç litredir?",
+      "Kızıl Fırın seramik atölyesinde grup dersleri için belirlenen güncel kontenjan kaç kişidir?",
+      "Kızıl Fırın seramik atölyesinin resmi açılışı hangi tarihte yapılacaktır?"
+    ],
+    "sections": [
+      {
+        "day": "2026-02-08",
+        "heading": "İlk Kontenjan Planı",
+        "fact": "Kızıl Fırın atölyesinde grup dersleri için kontenjan sekiz kişi olarak planlandı.",
+        "filler": "Atölye içerisindeki tezgah yerleşimi planlanırken her katılımcının rahatça dönebileceği geniş bir çalışma alanı bırakılması hedeflendi. Masaların yüksekliği ayakta şekillendirme yapmaya uygun ölçülerde seçildi ve alt raflara ortak kullanılacak ahşap modelaj aletleri yerleştirildi. Gün ışığının masalara doğrudan vurması için pencere önündeki boşluk tamamen açık tutuldu ve duvar boyası mat kırık beyaz seçildi."
+      },
+      {
+        "day": "2026-02-19",
+        "heading": "Fırın Odası Ön Hazırlığı",
+        "fact": "Kızıl Fırın atölyesi için elektrikli fırın kapasitesi doksan litre olarak belirlendi.",
+        "filler": "Fırın odasının zemin kaplaması yüksek ısıya dayanıklı seramik karolarla yenilendi ve duvar çevresinde ısı yalıtımı sağlayan özel paneller kullanıldı. Havalandırma bacasının dış cepheye bağlantısı tamamlanarak pişirim sırasında oluşacak sıcak havanın hızlıca tahliye edilmesi sağlandı. Elektrik panosundan bu odaya ayrı bir güvenlik hattı çekildi ve zemin eğimi temizlik kolaylığı için yeniden düzenlendi."
+      },
+      {
+        "day": "2026-03-04",
+        "heading": "Açılış Günü Kararı",
+        "fact": "Kızıl Fırın seramik atölyesinin resmi açılışı 16 Mayıs 2026 tarihinde yapılacaktır.",
+        "filler": "Ziyaretçilerin mekanı rahatça gezebilmesi için giriş bölümüne el yapımı fincan ve vazoların sergileneceği uzun bir karşılama rafı monte edildi. Bahçe kapısının yanındaki tabelanın boyama işlemi tamamlandı ve dış cephedeki taş duvarlar yumuşak fırçalarla temizlendi. Ayrıca açılış gününde gelen misafirlere sunulacak bitki çayları için küçük bir servis köşesi oluşturularak düzenlendi."
+      },
+      {
+        "day": "2026-03-17",
+        "heading": "Kurutma Rafları Kurulumu",
+        "fact": "Atölye duvarına ham ürünlerin beklemesi için ahşap kurutma rafları monte edildi.",
+        "filler": "Çömlekçi çarkından yeni inen nemli kapların çatlamadan yavaşça kuruyabilmesi için hava akımından uzak bir köşe belirlendi. Rafların aralıkları hem küçük kaselerin hem de uzun sürahilerin sığabileceği ölçülerde ayarlandı ve tahta yüzeyler suya dayanıklı doğal yağ ile korundu. Hamur yoğurma tezgahının hemen yanında bulunan bu raf sistemi günlük üretimin düzenli istiflenmesini kolaylaştırdı."
+      },
+      {
+        "day": "2026-04-02",
+        "heading": "Güncel Fırın Tercihi",
+        "fact": "Kızıl Fırın atölyesindeki elektrikli fırın kapasitesi yüz elli litreye çıkarıldı.",
+        "filler": "Bisküvi pişirimi ile sırlı pişirim arasındaki geçişlerin aksamaması için fırın rafları ve ısıya dayanıklı destek ayakları yedekli biçimde temin edildi. Sır hazırlama bölümündeki renk deneme plakaları da aynı gün numaralandırılarak ayrı kutulara yerleştirildi. Böylece derslerde üretilen farklı boyutlardaki seramik parçaların tek seferde ve dengeli bir ısı dağılımıyla pişirilmesi amaçlandı."
+      },
+      {
+        "day": "2026-04-14",
+        "heading": "Kontenjan Düzenlemesi",
+        "fact": "Kızıl Fırın atölyesindeki grup dersleri kontenjanı on iki kişiye yükseltildi.",
+        "filler": "Eklenen yeni çalışma tabureleri tezgahların iki yanına eşit aralıklarla dizildi ve her oturma noktası için ayrı su kabı hazırlandı. Çamur artıklarının lavabo giderini tıkamaması adına tezgah altına geniş bir çökeltme kovası sistemi kuruldu. Ayrıca pamuklu önlüklerin asılacağı ahşap duvar askılıkları yenilenerek giriş koridorunun her zaman düzenli ve ferah görünmesi sağlandı."
+      }
+    ],
+    "gold": [
+      4,
+      5,
+      2
+    ]
+  },
+  {
+    "name": "Sır Ocağı",
+    "question": "Sır Ocağı seramik atölyesinde son durumda kaç adet çömlekçi çarkı bulunmaktadır, bir oturum süresi kaç saattir ve açılış hangi tarihte gerçekleşecektir?",
+    "singles": [
+      "Sır Ocağı seramik atölyesinde son durumda kaç adet çömlekçi çarkı bulunmaktadır?",
+      "Sır Ocağı seramik atölyesinde bir ders oturumu güncel olarak kaç saat sürmektedir?",
+      "Sır Ocağı seramik atölyesinin açılışı hangi tarihte gerçekleşecektir?"
+    ],
+    "sections": [
+      {
+        "day": "2026-03-09",
+        "heading": "Çark Bölümü İlk Planı",
+        "fact": "Sır Ocağı atölyesine başlangıçta dört adet çömlekçi çarkı yerleştirilmesi kararlaştırıldı.",
+        "filler": "Tornaların konulacağı aydınlık köşede su sıçramalarına karşı duvar yüzeyi suya dayanıklı sıva ile kaplandı ve zemin taşları kaymaz dokuda seçildi. Ayak pedallarının kabloları yürüme yolunun kenarından geçirilerek düzenli bir koruma kanalı içine alındı. Böylece yoğun çalışma sırasında hem güvenliğin artırılması hem de günlük temizlik işlemlerinin çok kısa sürede tamamlanması hedeflendi."
+      },
+      {
+        "day": "2026-03-22",
+        "heading": "Açılış Tarihi Belirlemesi",
+        "fact": "Sır Ocağı seramik atölyesinin açılışı 24 Haziran 2026 tarihinde gerçekleşecektir.",
+        "filler": "Bahçe girişindeki eski taş basamaklar onarıldı ve mekanın önüne konukların dinlenebileceği geniş ahşap banklar yerleştirildi. İlk gün sergisi için daha önce üretilmiş taş çanaklar ile dokulu vazolar cam vitrine özenle dizildi. Tavandaki aydınlatma armatürleri seramik yüzeylerdeki renk geçişlerini doğru gösterecek sıcak tonda seçildi ve tüm vitrin camları dikkatlice parlatıldı."
+      },
+      {
+        "day": "2026-04-05",
+        "heading": "Oturum Süresi Taslağı",
+        "fact": "Sır Ocağı atölyesinde bir ders oturumu başlangıçta iki saat olarak planlandı.",
+        "filler": "Ders akışının verimli ilerlemesi için önce kil yoğurma tekniğinin gösterilmesi ardından el yapımı şekillendirme aşamasına geçilmesi öngörüldü. Ara temizlik sırasında kullanılacak yumuşak süngerler, derin su kovaları ve kesme telleri her masanın orta kısmına bırakıldı. Program taslağında teorik anlatımın kısa tutulması ve katılımcıların doğrudan doğal çamurla temas etmesi özellikle önemsendi."
+      },
+      {
+        "day": "2026-04-18",
+        "heading": "Sır Malzemeleri Deposu",
+        "fact": "Sır ve oksit pigmentleri için kilitli havalandırmalı bir malzeme dolabı hazırlandı.",
+        "filler": "Toz halindeki tüm minerallerin nemlenmesini önlemek amacıyla cam kavanozların kapakları hava sızdırmaz contalarla yenilendi. Tartım işlemlerinde kullanılacak hassas teraziler ile geniş karıştırma kapları alt çekmeceye yerleştirildi ve koruyucu toz maskeleri kolay ulaşılabilecek bir rafa konuldu. Her sır reçetesinin renk tonu küçük test plakaları üzerine özenle uygulanarak örnek panosuna asıldı."
+      },
+      {
+        "day": "2026-05-03",
+        "heading": "Güncel Oturum Süresi",
+        "fact": "Sır Ocağı atölyesinde bir ders oturumu süresi üç saate çıkarıldı.",
+        "filler": "Yapılan deneme çalışmalarında hamurun yeterince dinlendirilmesi ve ince detay düzeltmelerinin aceleye gelmemesi gerektiği açıkça gözlemlendi. Oturum aralarında sıcak içecek ikramı yapılabilmesi için ahşap bir dinlenme köşesi oluşturuldu ve el yıkama lavabosunun yanına doğal zeytinyağlı sabunlar bırakıldı. Yeni program düzeni tüm katılımcıların özenle yaptıkları parçaları güzelce tamamlamadan masadan kalkmamasını sağlamayı amaçlıyor."
+      },
+      {
+        "day": "2026-05-15",
+        "heading": "Çark Sayısı Güncellemesi",
+        "fact": "Sır Ocağı atölyesindeki çömlekçi çarkı sayısı yedi adede çıkarıldı.",
+        "filler": "Eklenen yeni üniteler için yan duvardaki ahşap raf bir miktar yana kaydırıldı ve her tornanın yanına yüksekliği kolayca ayarlanabilen döner tabureler konuldu. Su sıçrama koruyucularının montajı hızla tamamlanarak ayak kontrol mekanizmalarının sorunsuz çalıştığı tek tek doğrulandı. Böylece gereksiz bekleme sırası oluşmadan tüm öğrencilerin aynı anda torna başında pratik yapabilmesi sağlandı."
+      }
+    ],
+    "gold": [
+      5,
+      4,
+      1
+    ]
+  },
+  {
+    "name": "Toprak Avlu",
+    "question": "Toprak Avlu seramik atölyesi için açılışta kullanılmasına karar verilen son kil türü nedir, serbest çalışma günü hangi gün olarak belirlenmiştir ve atölye hangi tarihte açılacaktır?",
+    "singles": [
+      "Toprak Avlu seramik atölyesinde açılışta kullanılmasına karar verilen son kil türü nedir?",
+      "Toprak Avlu seramik atölyesinde serbest çalışma günü güncel olarak hangi gün belirlenmiştir?",
+      "Toprak Avlu seramik atölyesi hangi tarihte açılacaktır?"
+    ],
+    "sections": [
+      {
+        "day": "2026-06-04",
+        "heading": "Avlu Gölgelik Düzeni",
+        "fact": "Atölye avlusuna yaz sıcağından korunmak için keten gölgelik çekildi.",
+        "filler": "Bahçedeki taş zemin tazyikli suyla yıkanarak yosunlardan temizlendi ve duvar dibindeki toprak saksılara kuraklığa dayanıklı aromatik bitkiler dikildi. Açık havada el şekillendirme yapmak isteyen konuklar için gölge altında kalan iki adet sağlam meşe masa konumlandırıldı. Akşam saatlerinde mekanın sıcak bir görünüm kazanması için ahşap direklere yumuşak ışıklı cam fenerler asıldı."
+      },
+      {
+        "day": "2026-06-18",
+        "heading": "Serbest Çalışma İlk Taslağı",
+        "fact": "Toprak Avlu atölyesinde serbest çalışma günü başlangıçta çarşamba olarak düşünüldü.",
+        "filler": "Bu özel oturumlarda katılımcıların kendi tasarımlarını bağımsız biçimde şekillendirebilmesi için tüm ahşap kalıplar ve merdane takımları ortak kullanıma açılacaktı. Hazırlık masalarının yanına ölçü şablonları ile farklı ahşap kalınlık çıtaları yerleştirilerek tabak ve kase yapımı kolaylaştırıldı. Ayrıca yarım kalan işlerin nemini uzun süre koruması için şeffaf koruma örtüleri temin edilip rafa dizildi."
+      },
+      {
+        "day": "2026-07-02",
+        "heading": "İlk Çamur Seçimi",
+        "fact": "Toprak Avlu atölyesi açılışta kırmızı kil ile çalışmayı planladı.",
+        "filler": "Hazır kil paketlerinin taze kalması amacıyla arka depodaki ahşap paletler yerden yüksekte kuruldu ve oda sıcaklığının sabit tutulması sağlandı. Yoğurma masasının üzeri kalın doğal keten bezle kaplanarak hamurun tahtaya yapışması engellendi. Çamur artıklarını geri dönüştürmek için köşeye iki büyük su teknesi yerleştirildi ve alçı kurutma plakaları duvar kenarına özenle sıralandı."
+      },
+      {
+        "day": "2026-07-16",
+        "heading": "Güncel Kil Tercihi",
+        "fact": "Toprak Avlu atölyesinde açılışta kullanılacak kil beyaz taş kili olarak değiştirildi.",
+        "filler": "Yüksek pişirim sıcaklığında sağlamlık ve su geçirmezlik sunan yeni hamur yapısının günlük sofra ürünlerinde daha iyi sonuç verdiği görüldü. Sır denemelerinde şeffaf ve mat yüzeylerin dokulu zeminler üzerinde renkleri daha dengeli gösterdiği not edildi. Bu kararın ardından tüm fırın pişirim eğrileri ile küçük test plakası örnekleri yeniden gözden geçirildi."
+      },
+      {
+        "day": "2026-07-29",
+        "heading": "Resmi Açılış Takvimi",
+        "fact": "Toprak Avlu seramik atölyesi 12 Eylül 2026 tarihinde açılacaktır.",
+        "filler": "Açılış gününde ziyaretçilerin kısa bir çamur şekillendirme deneyimi yaşayabilmesi için bahçe masalarına küçük hamur blokları ve ahşap spatulalar hazırlandı. Vitrin bölümündeki tüm raflar boşaltılarak yeni fırınlanan el yapımı sürahiler ile sade fincan takımları özenle sergilenmeye başlandı. Kapı girişindeki küçük ahşap pano da doğal ortama uygun kurutulmuş başak demetleriyle güzelce süslendi."
+      },
+      {
+        "day": "2026-08-11",
+        "heading": "Çalışma Günü Güncellemesi",
+        "fact": "Toprak Avlu atölyesinin serbest çalışma günü cumartesi olarak değiştirildi.",
+        "filler": "Hafta içi yoğunluğu nedeniyle gündüz saatlerinde atölyeye gelemeyen seramik meraklılarının daha rahat katılım gösterebilmesi için çalışma takvimi yeniden düzenlendi. Atölye içindeki ahşap el aletlerinin sayısı artırılarak aynı anda birden fazla kişinin kalıp alabilmesi kolaylaştırıldı. Ayrıca doğal temizlik malzemeleri ve yedek pamuklu el havluları lavabo altındaki dolaplara düzenli biçimde yerleştirildi."
+      }
+    ],
+    "gold": [
+      3,
+      5,
+      4
+    ]
+  }
+]
