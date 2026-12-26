@@ -345,6 +345,10 @@ def hint(state, harness, payload):
     return ''
 
 
+def _paragraphs(body):
+    return [part.strip() for part in re.split(r'\n[ \t]*\n', body.replace('\r\n', '\n'))]
+
+
 def write(vault, state, harness, session, text, *, day=None, record=None, checkpoint_key=None,
           secret_policy=None):
     """Append only the explicitly supplied summary through the existing source writer.
@@ -409,8 +413,7 @@ def write(vault, state, harness, session, text, *, day=None, record=None, checkp
                 pending = value.get('backfill_digest')
                 if pending and content and len(content.encode('utf-8')) <= MAX_NOTE_BYTES:
                     _, existing_body = parse(content)
-                    for part in existing_body.replace('\r\n', '\n').split('\n\n'):
-                        candidate = part.strip()
+                    for candidate in _paragraphs(existing_body):
                         if hashlib.sha256(candidate.encode()).hexdigest() == pending:
                             paragraph = candidate
                             break
@@ -433,8 +436,7 @@ def write(vault, state, harness, session, text, *, day=None, record=None, checkp
                 current, body = parse(content)
                 if any(current.get(k) != metadata[k] for k in ('chat_trace', 'visibility', 'remote_allowed')):
                     raise ValueError('existing monthly note has different ownership/privacy; preserved')
-                paragraphs = [part.strip() for part in body.replace('\r\n', '\n').split('\n\n')]
-                if paragraph in paragraphs:
+                if paragraph in _paragraphs(body):
                     expected = content
                     result = {'status': 'unchanged', 'source': source}
                 else:
