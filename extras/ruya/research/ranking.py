@@ -4,6 +4,7 @@ from __future__ import annotations
 import hashlib
 import importlib
 import json
+import os
 import sys
 import tempfile
 import threading
@@ -49,15 +50,49 @@ def _local(corpus, embedding, focus_ids, retry_ids):
     if not anchors:
         return chunks, {}, {}, None
 
-    path_docs, docs, links = defaultdict(set), defaultdict(list), {}
+    from corpus import NOTE_SUFFIXES, canonical, path_link
+
+    by_name, docs, links = defaultdict(set), defaultdict(list), {}
+    by_path = None
     for chunk in chunks.values():
         docs[chunk.doc_id].append(chunk)
         for name in (chunk.title, chunk.path):
-            path_docs[_link_key(name)].add(chunk.doc_id)
+            by_name[_link_key(name)].add(chunk.doc_id)
+
+    def link_docs(source, target):
+        nonlocal by_path
+        link = path_link(target.strip().removeprefix("[[").removesuffix("]]")).replace("\\", "/")
+        if not link:
+            return ()
+        if "/" not in link:
+            return by_name.get(_link_key(target), ())
+        near = Path(os.path.normpath(Path(source).parent / link)).as_posix()
+        if near.startswith(("../", "/")) or ":" in near:
+            return ()
+        if by_path is None:
+            # Documents without passages still make a path ambiguous.
+            by_path = defaultdict(set)
+            db = getattr(corpus, "db", None)
+            rows = (db.execute("SELECT id, path FROM docs") if db is not None else
+                    ((ident, parts[0].path) for ident, parts in docs.items()))
+            for ident, path in rows:
+                if path:
+                    by_path[canonical(path)].add(ident)
+        paths = {canonical(near), canonical(link).lstrip("/")}
+        if Path(link).suffix.casefold() not in NOTE_SUFFIXES:
+            paths.update(path + ".md" for path in tuple(paths))
+        found = set()
+        for path in paths:
+            matches = by_path.get(path, ())
+            if len(matches) > 1:
+                return ()
+            found.update(matches)
+        return found
+
     for chunk in chunks.values():
         resolved = set()
         for target in chunk.links:
-            doc_ids = path_docs.get(_link_key(target), set())
+            doc_ids = link_docs(chunk.path, target)
             if len(doc_ids) == 1:
                 resolved.update(doc_ids)
         links[chunk.id] = resolved
