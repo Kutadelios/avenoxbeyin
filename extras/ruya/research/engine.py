@@ -78,11 +78,21 @@ def choose(corpus,tools,embed,chunks,day,history,retry):
 def key(x):
     return hashlib.sha256(dumps(x).encode()).hexdigest()
 def independent(refs,ids):
+    ids=list(dict.fromkeys(i for i in ids if not refs[i].get('derived')))
+    normalized={i:' '.join(refs[i]['text'].casefold().split()) for i in ids}
+    count=_independent_in_order(refs,ids,normalized)
+    if count==1:
+        # A broad first passage can overlap two otherwise independent successes.
+        for n in range(1,len(ids)-1):
+            alternative=_independent_in_order(refs,[ids[n],*ids[:n],*ids[n+1:]],normalized)
+            if alternative>=2:return alternative
+    return count
+
+def _independent_in_order(refs,ids,normalized):
     unique=set();texts=set();spans={}
     for i in ids:
         r=refs[i]
-        if r.get('derived'):continue
-        text=' '.join(r['text'].casefold().split())
+        text=normalized[i]
         if text in texts:continue
         event=r.get('event') or (r['doc_id'],r['start'],r['end'])
         if event in unique:continue
