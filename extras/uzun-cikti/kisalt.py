@@ -95,7 +95,8 @@ def kaydet(klasor, veri):
 def hatalar(orta):
     """Hata satırları, bir önceki ve iki sonraki satırla."""
     satirlar = orta.splitlines()
-    sira = sorted({n + k for n, s in enumerate(satirlar) if HATA.search(s.replace('İ', 'i').replace('I', 'ı') + ' ' + s)
+    renksiz = (re.sub(r'\x1b\[[0-9;:]*m', '', s) if '\x1b' in s else s for s in satirlar)
+    sira = sorted({n + k for n, s in enumerate(renksiz) if HATA.search(s.replace('İ', 'i').replace('I', 'ı') + ' ' + s)
                    for k in (-1, 0, 1, 2) if 0 <= n + k < len(satirlar)})
     return ''.join(satirlar[n] + '\n' for n in sira)
 
