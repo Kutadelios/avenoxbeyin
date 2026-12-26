@@ -68,7 +68,15 @@ def read_exclusions(vault):
     try:
         # Decode first so a truncated BOM still raises UnicodeDecodeError.
         text = _regular_bytes(path).decode('utf-8')
-        data = json.loads(text.removeprefix('\ufeff'))
+        def unique_keys(pairs):
+            result = {}
+            for key, value in pairs:
+                if key in result:
+                    raise ValueError(f'Duplicate key {key!r} in {path.name}')
+                result[key] = value
+            return result
+
+        data = json.loads(text.removeprefix('\ufeff'), object_pairs_hook=unique_keys)
     except json.JSONDecodeError as exc:
         raise json.JSONDecodeError(path.name + ' is not valid JSON: ' + exc.msg, exc.doc, exc.pos) from None
     except RecursionError:  # past the decoder's nesting limit: malformed too (beyin_v3.load_json)
