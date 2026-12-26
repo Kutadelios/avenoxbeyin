@@ -126,6 +126,13 @@ def extract_docx(raw):
                 walk(node)
                 return ''.join(pieces)
 
+            def row_cells(row):
+                for child in row:
+                    if child.tag == W + 'tc':
+                        yield child
+                    elif child.tag == W + 'sdt':
+                        yield from child.iterfind(W + 'sdtContent/' + W + 'tc')
+
             def columns(node, path):
                 found = node.find(path)
                 value = found.get(W + 'val', '') if found is not None else ''
@@ -144,7 +151,7 @@ def extract_docx(raw):
                     for row in block.findall(W + 'tr'):
                         # A row can start further right: w:gridBefore columns come before its first cell.
                         cells, spanned = [], columns(row, W + 'trPr/' + W + 'gridBefore')
-                        for cell in row.findall(W + 'tc'):
+                        for cell in row_cells(row):
                             if cell.find('.//' + W + 'tbl') is not None:
                                 issues.add('nested_table')
                             texts = (' '.join(paragraph(p).split()) for p in cell.findall(W + 'p'))
