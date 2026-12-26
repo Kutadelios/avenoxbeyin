@@ -80,17 +80,19 @@ def _key(text):
 def _note_index(vault):
     """Every trailing path of every file and folder outside hidden folders, with and without .md.
 
-    Obsidian resolves [[name]], [[sub/name]] and [[root/sub/name]] by path suffix, case-insensitively,
-    so one set answers bare names, partial paths and full paths on every file system alike.
+    Obsidian resolves relative links by path suffix, case-insensitively. Only full vault paths
+    also get a leading slash, so absolute links cannot match a suffix of a longer path.
     """
     keys = set()
     for path in _walk(vault, skip_hidden=True):
         full = path.relative_to(vault).parts
         for start in range(len(full)):
             tail = _key('/'.join(full[start:]))
-            keys.add(tail)
-            if tail.endswith('.md'):
-                keys.add(tail[:-3])
+            variants = (tail, '/' + tail) if start == 0 else (tail,)
+            for key in variants:
+                keys.add(key)
+                if key.endswith('.md'):
+                    keys.add(key[:-3])
     return keys
 
 
@@ -132,18 +134,20 @@ def _live(vault, source, target, index):
 
     A relative path is tried from the file's folder, the vault root and the skill folder, then by
     Obsidian's case-insensitive path-suffix lookup, so the answer is the same on macOS, Linux and
-    Windows. An absolute path names one place instead of a folder to search (see _target_paths).
+    Windows. Each interpretation of an absolute target requires a full vault path match
+    (see _target_paths).
     """
     paths = _target_paths(vault, source, target)
     if paths is None:
         return None  # the link leaves the vault
+    prefix = '/' if _absolute(target) else ''
     inside = False
     for path in paths:
         if not _inside(vault, path):
             continue
         inside = True
         relative = Path(os.path.relpath(os.path.normpath(path), vault)).as_posix()
-        if _exists(path) or _key(relative) in index:
+        if _exists(path) or prefix + _key(relative) in index:
             return True
     return False if inside else None
 
