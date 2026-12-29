@@ -17,6 +17,35 @@ START = datetime(2026, 12, 16, 12, tzinfo=TR).timestamp()
 
 
 class EvaluateTest(unittest.TestCase):
+    def check_artifact_gaps(self, cases):
+        home = Path(self.enterContext(tempfile.TemporaryDirectory())).resolve()
+        init(home)
+        with closing(db(home)) as connection:
+            begin(connection, home, now=START)
+            with connection:
+                connection.execute("INSERT INTO runs VALUES(?,?,?,?,?,?)",
+                                   (RUN, slot_key(START, 0), START + 1, START + 5, "ok", "{}"))
+                connection.execute("INSERT INTO events VALUES(?,?,?,?)",
+                                   (START + 2, RUN, "model", '{"input_tokens":17}'))
+        run = home / RUN
+        run.mkdir()
+        for name, value in cases:
+            with self.subTest(name=name, value=value):
+                files = {"ranking.json": {}, "selection.json": {}, "research.json": {}, "checks.json": []}
+                files[name] = value
+                for target, content in files.items():
+                    save(run / target, content)
+                result = evaluate(home, now=START + 10)
+                self.assertEqual(result["runs"][0]["artifact_gaps"], [{"file": name, "issue": "invalid_shape"}])
+                self.assertEqual(result["cost"]["provider_tokens"]["astra"]["input_tokens"], 17)
+                self.assertNotIn("private-sentinel", json.dumps(result))
+
+    def test_wrong_artifact_roots_do_not_abort_evaluation_or_disappear(self):
+        self.check_artifact_gaps([
+            ("ranking.json", None), ("selection.json", ["private-sentinel"]),
+            ("research.json", False), ("checks.json", {}), ("checks.json", [None]),
+        ])
+
     def delivery(self, states, events):
         from evaluate import _delivery
         home = Path(self.enterContext(tempfile.TemporaryDirectory())).resolve()
