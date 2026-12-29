@@ -56,20 +56,27 @@ def _json(raw):
     return value if isinstance(value, dict) else {}
 
 
+def _records(value):
+    return isinstance(value, list) and all(isinstance(item, dict) for item in value)
+
+
 def _artifact(directory, name, errors, required=False):
+    empty = [] if name == "checks.json" else {}
     target = directory / name
     if directory.is_symlink() or target.is_symlink() or target.resolve() != target:
         errors.append({"file": name, "issue": "redirected"})
-        return {}
+        return empty
     try:
         data = json.loads(target.read_text(encoding="utf-8-sig"))
-        return data
+        if _records(data) if name == "checks.json" else isinstance(data, dict):
+            return data
+        errors.append({"file": name, "issue": "invalid_shape"})
     except FileNotFoundError:
         if required:
             errors.append({"file": name, "issue": "missing"})
-    except (OSError, ValueError, UnicodeError):
+    except (OSError, ValueError, RecursionError):
         errors.append({"file": name, "issue": "unreadable"})
-    return {}
+    return empty
 
 
 def _deltas(lanes, observed, cited):
@@ -138,8 +145,6 @@ def _day(analysis_path, row, events, day):
     ranking = _artifact(analysis_path, "ranking.json", errors, ok)
     research = _artifact(analysis_path, "research.json", errors, ok)
     checks = _artifact(analysis_path, "checks.json", errors, ok)
-    if not isinstance(checks, list):
-        checks = []
     review, cited = _candidate_review(research)
     report = ranking.get("report", {})
     provider = report.get("jev", {})
