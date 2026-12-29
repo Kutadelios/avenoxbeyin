@@ -223,6 +223,24 @@ class FollowUpTopicTest(ContinuityCase):
         self.assertIn(wanted, text)
         self.assertNotIn(other, text)
 
+    def test_unreadable_turns_keep_the_local_result(self):
+        path = self.saved_turn()
+        turn = json.loads(path.read_text(encoding='utf-8'))
+        for bad in (json.dumps(dict(turn, at=10 ** 400)), '[' * 2000 + ']' * 2000):
+            with self.subTest(size=len(bad)):
+                path.write_text(bad, encoding='utf-8')
+                self.assertFalse(self.resolve('bunu detaylandır', now=101.0)[1])
+
+    def test_repeated_sources_and_noninteger_revisions_do_not_anchor_the_topic(self):
+        path = self.saved_turn()
+        turn = json.loads(path.read_text(encoding='utf-8'))
+        ref, = turn['refs']
+        self.assertEqual(ref['revision'], 1)
+        for refs in ([dict(ref, revision=True)], [dict(ref, revision=1.0)], [ref, ref]):
+            with self.subTest(refs=refs):
+                path.write_text(json.dumps(dict(turn, refs=refs)), encoding='utf-8')
+                self.assertFalse(self.resolve('bunu detaylandır')[1])
+
     def test_new_section_words_keep_current_local_evidence(self):
         query = 'copper deployment anlat'
         local = self.store.context_for('claude', query, strict=True, budget_chars=5000)
