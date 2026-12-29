@@ -110,7 +110,7 @@ def _read(path, now):
                 not isinstance(value.get('refs'), list) or not 1 <= len(value['refs']) <= MAX_REFS):
             return None
         return value
-    except (OSError, ValueError, TypeError):
+    except (OSError, ValueError, TypeError, OverflowError, RecursionError):
         return None
 
 
