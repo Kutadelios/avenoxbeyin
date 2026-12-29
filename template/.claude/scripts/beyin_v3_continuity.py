@@ -116,9 +116,11 @@ def _read(path, now):
 
 def _current(store, saved):
     if any(not isinstance(ref, dict) or not isinstance(ref.get('id'), str)
-           or not ref['id'] for ref in saved['refs']):
+           or not ref['id'] or type(ref.get('revision')) is not int for ref in saved['refs']):
         return []
     ids = {ref['id'] for ref in saved['refs']}
+    if len(ids) != len(saved['refs']):
+        return []  # one record already holds all its delivered ranges
     try:
         from beyin_v3_learning import topic_records
     except ImportError:

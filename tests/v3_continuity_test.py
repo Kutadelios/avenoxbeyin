@@ -111,6 +111,13 @@ class SavedTurnTest(ContinuityCase):
         again = runtime.render_context(delivered, 1500)[1]
         self.assertEqual(again['records'][0]['source_sha256'], target['source_sha256'])
 
+    def test_distinct_notes_may_share_a_revision_number(self):
+        notes = [self.note(name) for name in ('primary', 'secondary')]
+        self.remember('Quartz deployment', runtime.pack_context(notes))
+        context, inherited = self.resolve('bunu detaylandır')
+        self.assertTrue(inherited)
+        self.assertEqual([r['id'] for r in context['records']], ['primary', 'secondary'])
+
     def test_a_followup_cannot_carry_a_note_into_another_project(self):
         self.remember('Quartz deployment', runtime.pack_context([self.note('target')]))
         for project, expected in (('other', False), ('demo', True)):
