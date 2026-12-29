@@ -46,6 +46,17 @@ class EvaluateTest(unittest.TestCase):
             ("research.json", False), ("checks.json", {}), ("checks.json", [None]),
         ])
 
+    def test_nested_artifact_shapes_also_report_the_affected_file(self):
+        self.check_artifact_gaps([
+            ("selection.json", {"actual_packet_chars": None}),
+            ("selection.json", {"missed_areas": "private-sentinel"}),
+            ("ranking.json", {"report": {"lanes": {"a": {"semantic": None}}}}),
+            ("ranking.json", {"report": {"jev": {"usage": []}}}),
+            ("research.json", {"candidates": [{"status": "rejected", "reviews": [None]}]}),
+            ("research.json", {"usage": {"turns": "private-sentinel"}}),
+            ("research.json", {"scope": {"discovered_doc_ids": None}}),
+        ])
+
     def delivery(self, states, events):
         from evaluate import _delivery
         home = Path(self.enterContext(tempfile.TemporaryDirectory())).resolve()

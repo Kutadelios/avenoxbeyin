@@ -60,6 +60,39 @@ def _records(value):
     return isinstance(value, list) and all(isinstance(item, dict) for item in value)
 
 
+def _valid_shape(name, data):
+    """Only require the containers traversed by the aggregate. Fields may be absent."""
+    if name == "checks.json":
+        return _records(data)
+    if not isinstance(data, dict):
+        return False
+    if name == "selection.json":
+        return (isinstance(data.get("missed_areas", []), list)
+                and isinstance(data.get("actual_packet_chars", {}), dict))
+    if name == "ranking.json":
+        report = data.get("report", {})
+        if not isinstance(report, dict):
+            return False
+        lanes, provider = report.get("lanes", {}), report.get("jev", {})
+        return (isinstance(report.get("disagreements", {}), dict)
+                and isinstance(provider, dict) and isinstance(provider.get("usage", {}), dict)
+                and isinstance(lanes, dict)
+                and all(isinstance(lane, dict) and isinstance(lane.get("semantic", {}), dict)
+                        for lane in lanes.values()))
+    if name == "research.json":
+        candidates = data.get("candidates", [])
+        scope, usage = data.get("scope", {}), data.get("usage", {})
+        return (isinstance(data.get("independence", {}), dict)
+                and isinstance(data.get("evidence_refs", {}), dict)
+                and isinstance(scope, dict) and isinstance(scope.get("discovered_doc_ids", []), list)
+                and isinstance(usage, dict)
+                and all(isinstance(usage.get(key, {}), dict) for key in ("turns", "tool_calls"))
+                and _records(candidates)
+                and all(isinstance(item.get("sufficiency", {}), dict) and _records(item.get("reviews", []))
+                        for item in candidates))
+    return True
+
+
 def _artifact(directory, name, errors, required=False):
     empty = [] if name == "checks.json" else {}
     target = directory / name
@@ -68,7 +101,7 @@ def _artifact(directory, name, errors, required=False):
         return empty
     try:
         data = json.loads(target.read_text(encoding="utf-8-sig"))
-        if _records(data) if name == "checks.json" else isinstance(data, dict):
+        if _valid_shape(name, data):
             return data
         errors.append({"file": name, "issue": "invalid_shape"})
     except FileNotFoundError:
