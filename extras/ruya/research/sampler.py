@@ -90,11 +90,12 @@ _RE_DATE_TIME = re.compile(
     r"|ağustos|agustos|eylül|eylul|ekim|kasım|kasim|aralık|aralik)(?:\s+\d{2,4})?"
     r"|(?:ocak|şubat|subat|mart|nisan|mayıs|mayis|haziran|temmuz"
     r"|ağustos|agustos|eylül|eylul|ekim|kasım|kasim|aralık|aralik)\s+\d{4}"
-    r")\b"
+    r")\b(?:[-−](?=\d))?"  # Dropping Ocak 2025 must not turn 2025-2026 into a negative reading.
 )
 _RE_BLANK_LINES = re.compile(r"\n\s*\n+")
 # Letters and digits of every alphabet; the minus of a measurement counts as a word.
-_RE_WORD = re.compile(r"(?<!\w)-(?=\d)|[^\W_]+")
+# Markdown emphasis can precede a minus, but 10%-20% and 10°-20° are ranges.
+_RE_WORD = re.compile(r"(?<![^\W_])(?<!\d[%°])-(?=\d)|[^\W_]+")
 
 _MAX_TOKENS_PER_ROW = 48
 _MAX_PARA_MERGE_FREQ = 32
