@@ -482,6 +482,8 @@ python3 beyin.py mutation-queue
 | `receipt` | `event_id`, `summary`, `refs`, isteğe bağlı `harness`, `session`, `links` |
 
 - `source` her istekte bulunmalıdır, `task_update` ve `receipt` dahil.
+- `task_update` için `source` ile `payload.id` aynı görevi göstermeli. Görev başka dosyaya taşındıysa kuyruk
+  güncellemeyi `conflict` olarak ayırır. Güncel dosyayı ve revizyonu kontrol edip yeni bir istek oluştur.
 - `mutation_id` (8-64 İngilizce harf, rakam, `_`, `-`) verirsen aynı istek ikinci kez sıraya girmez. Aynı kimlik farklı
   istekle gelirse reddedilir.
 - Hedef not değiştiyse `--replay` ona dokunmaz, yanına `.sync-conflict-*.md` kopyası açar. Kopya notun gizlilik

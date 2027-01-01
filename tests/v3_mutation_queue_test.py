@@ -510,6 +510,26 @@ class ReplayTest(Base):
         self.assertEqual(errors, [])
         self.assertEqual({item['source'] for item in self.items()}, {'notes/first.md', 'notes/second.md'})
 
+    def test_task_update_must_match_both_source_and_id(self):
+        first, second = 'tasks/first.md', 'tasks/second.md'
+        self.sync.task_create(first, 'First', {'id': 'first', **TASK})
+        self.sync.task_create(second, 'Second', {'id': 'second', **TASK})
+        before = [(self.vault / source).read_bytes() for source in (first, second)]
+        self.enqueue('task_update', first, {'id': 'second', **ACTIVE})
+        self.replay(conflicts=1)
+        self.assertEqual([(self.vault / source).read_bytes() for source in (first, second)], before)
+        self.assertEqual(self.copies('tasks'), [])
+
+    def test_another_source_cannot_acknowledge_a_stale_task_update(self):
+        self.sync.task_create('tasks/new.md', 'New', {'id': 'job', **TASK})
+        self.sync.update_task('job', 1, ACTIVE['changes'])
+        self.enqueue('task_update', 'tasks/old.md', {'id': 'job', **ACTIVE})
+        self.replay(conflicts=1)
+        self.assertNotIn('reconciled', self.items()[0])
+        self.enqueue('task_update', 'tasks/./new.md', {'id': 'job', **ACTIVE})
+        self.replay(applied=1)
+        self.assertTrue(self.items()[1]['reconciled'])
+
     def test_replay_revalidates_source_even_for_tampered_queue(self):
         outside = self.tmp / 'victim.md'
         outside.write_text('preserve')

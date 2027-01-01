@@ -566,7 +566,7 @@ def _stored_task_fields(engine, fields):
     return fields
 
 
-def _task_reflects(engine, payload):
+def _task_reflects(engine, payload, path):
     """True when the task already carries this update: an interrupted replay applied it
     (or another writer made the same change) before the queue acknowledgement."""
     # sync() first completes an interrupted source write from the engine's journal.
@@ -578,6 +578,7 @@ def _task_reflects(engine, payload):
     record = json.loads(row[0])
     changes = _stored_task_fields(engine, payload.get('changes'))
     return (changes is not None and record.get('kind') == 'task' and type(record.get('revision')) is int and
+            engine._path(record['source']) == path and
             record['revision'] > payload['expected_revision'] and
             all(record.get(key) == value for key, value in changes.items()))
 
@@ -692,9 +693,10 @@ def _apply(engine, mut):
             return
     elif action == 'task_update':
         try:
-            result = engine.update_task(payload['id'], payload['expected_revision'], payload['changes'])
+            result = engine.update_task(payload['id'], payload['expected_revision'], payload['changes'],
+                                        expected_source=source)
         except RevisionConflict as exc:
-            if _task_reflects(engine, payload):
+            if _task_reflects(engine, payload, path):
                 mut.update(status='applied', idempotent=True, reconciled=True)
             else:  # a task_update has no conflict copy; the record stays for review
                 mut.update(status='conflict', error=str(exc))

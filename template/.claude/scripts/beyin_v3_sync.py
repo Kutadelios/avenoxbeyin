@@ -2460,7 +2460,7 @@ class SyncEngine:
                 message += f'; the file still says {written} because it was edited by hand'
         return message + '. Reread the task, then use the current revision as expected_revision'
 
-    def update_task(self, id, expected_revision, changes):
+    def update_task(self, id, expected_revision, changes, *, expected_source=None):
         allowed = {'title', 'status', 'project', 'visibility', 'facts', 'next_action', 'owner', 'priority', 'due_at', 'updated_at', 'supersedes', 'completion_contract', 'completion_criterion', 'evidence_refs'}
         if not isinstance(changes, dict) or set(changes) - allowed:
             raise self._unsupported_fields('unsupported task metadata changes',
@@ -2489,6 +2489,8 @@ class SyncEngine:
             record = json.loads(row[0])
             if record.get('kind') != 'task':
                 raise ValueError('explicit task source required')
+            if expected_source is not None and self._path(record['source']) != self._path(expected_source):
+                raise RevisionConflict('queued task source does not match its id; review the task before retrying')
             if type(expected_revision) is not int or record['revision'] != expected_revision:
                 raise RevisionConflict(self._revision_conflict(record))
             if record.get('completion_contract') == 'strict' and changes.get('completion_contract', 'strict') != 'strict':
